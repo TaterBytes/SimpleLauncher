@@ -1,6 +1,8 @@
-<h1><img src=https://github.com/user-attachments/assets/4a05a667-1267-47c9-8af9-950d65be37c9 alt="SimpleLauncher Logo" width="30"> SimpleLauncher</h1> 
+<h1><img src=https://github.com/user-attachments/assets/4a05a667-1267-47c9-8af9-950d65be37c9 alt="SimpleLauncher Logo" width="30"> SimpleLauncher</h1>
 
-<p><strong>Version 2 Now Available</strong></p>
+<h4><p>New User Friendly UI Version Coming Soon</p></h4>
+
+<p>Version 2</p>
 
 ![Simple-Launcher-v2](https://github.com/user-attachments/assets/dfdbecb6-25f8-45c5-812b-f0d34214a5dd)
 
