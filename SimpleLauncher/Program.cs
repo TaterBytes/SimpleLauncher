@@ -1,5 +1,7 @@
 using System;
 using System.Windows.Forms;
+using SimpleLauncher;
+using SimpleLauncher.Forms1;
 
 internal static class Program
 {
@@ -8,6 +10,7 @@ internal static class Program
     {
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
-        Application.Run(new Form1());
+        var settings = LauncherSettings.Load();
+        Application.Run(new Form1(settings));
     }
 }
