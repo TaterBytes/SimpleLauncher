@@ -5,11 +5,11 @@ It provides a controlled environment where only approved applications are access
 
 <p><strong>Version 3 Now Available</strong></p>
 
-![Simple-Launcher-v2-Setup](https://github.com/user-attachments/assets/dfdbecb6-25f8-45c5-812b-f0d34214a5dd)
+![Simple-Launcher-v2-Setup](https://github.com/user-attachments/assets/2edace0e-4aec-4eb5-bfd6-5c45ef405548)
 
-![Simple-Launcher-v2](https://github.com/user-attachments/assets/0beedeef-42e2-4e27-bd20-fe152bacdff4)
+![Simple-Launcher-v2](https://github.com/user-attachments/assets/e76663a7-b6e0-42d3-895f-fcb9e5f55c9c)
 
-![Simple-Launcher-v2-Parental](https://github.com/user-attachments/assets/0beedeef-42e2-4e27-bd20-fe152bacdff4)
+![Simple-Launcher-v2-Parental](https://github.com/user-attachments/assets/7b3179be-45c0-42dc-a528-c7843376847f)
 
 <hr>
 
