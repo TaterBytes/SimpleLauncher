@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Assets\SimpleLauncher.ico</ApplicationIcon>
+
+    <!-- Assembly Metadata (Checked at runtime & displayed in Windows File Properties) -->
+    <AssemblyName>SimpleLauncher</AssemblyName>
+    <Product>SimpleLauncher</Product>
+    <Company>TaterBytes</Company>
+    <Authors>TaterBytes</Authors>
+    <Version>3.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Embed icon for runtime SHA-256 tamper verification -->
+    <EmbeddedResource Include="Assets\SimpleLauncher.ico">
+      <LogicalName>SimpleLauncher.Assets.SimpleLauncher.ico</LogicalName>
+    </EmbeddedResource>
+
+    <!-- Copy runtime assets, config, and parent shortcuts cleanly on build -->
+    <Content Include="Assets\BackgroundBoy.jpg;Assets\BackgroundGirl.jpg;Assets\SimpleLauncher.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SimpleLauncher\Config\Shortcuts.ini;SimpleLauncher\Config\settings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SimpleLauncher\Parent Apps\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>
