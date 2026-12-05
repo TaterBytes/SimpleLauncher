@@ -20,7 +20,7 @@ Please \*\*do not create a public GitHub issue\*\* for security-related matters.
 
 
 
-\- Email: \*\*130803595+Dictator5869@users.noreply.github.com\*\*
+\- Email: \*\*BuggyMcBugface@outlook.com\*\*
 
 \- Use the subject: `SimpleLauncher Security Report`
 

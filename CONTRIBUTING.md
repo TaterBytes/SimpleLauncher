@@ -11,7 +11,7 @@ This project is designed to be simple, accessible, and helpful — and your supp
 
 If you’ve found a bug or unexpected behavior:
 
-- Check the [issues page](https://github.com/Dictator5869/SimpleLauncher/issues) to see if it’s already been reported.
+- Check the [issues page](https://github.com/TaterBytes/SimpleLauncher/issues) to see if it’s already been reported.
 - If not, open a new issue and include:
   - A clear description of the bug.
   - Steps to reproduce it.
@@ -24,7 +24,7 @@ If you’ve found a bug or unexpected behavior:
 
 Got an idea to improve SimpleLauncher?
 
-- Create a [feature request](https://github.com/Dictator5869/SimpleLauncher/issues/new?labels=enhancement) and explain:
+- Create a [feature request](https://github.com/TaterBytes/SimpleLauncher/issues/new?labels=enhancement) and explain:
   - What it does.
   - Why it would be useful.
   - How it fits with the current launcher design and user experience.
