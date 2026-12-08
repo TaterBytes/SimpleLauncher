@@ -6,9 +6,8 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <ApplicationIcon>Assets\SimpleLauncher.ico</ApplicationIcon>
+    <ApplicationIcon>..\Assets\SimpleLauncher.ico</ApplicationIcon>
 
-    <!-- Assembly Metadata (Checked at runtime & displayed in Windows File Properties) -->
     <AssemblyName>SimpleLauncher</AssemblyName>
     <Product>SimpleLauncher</Product>
     <Company>TaterBytes</Company>
@@ -22,19 +21,18 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Embed icon for runtime SHA-256 tamper verification -->
-    <EmbeddedResource Include="Assets\SimpleLauncher.ico">
+    <EmbeddedResource Include="..\Assets\SimpleLauncher.ico">
       <LogicalName>SimpleLauncher.Assets.SimpleLauncher.ico</LogicalName>
     </EmbeddedResource>
 
-    <!-- Copy runtime assets, config, and parent shortcuts cleanly on build -->
-    <Content Include="Assets\BackgroundBoy.jpg;Assets\BackgroundGirl.jpg;Assets\SimpleLauncher.png">
+    <Content Include="..\Assets\BackgroundBoy.jpg;..\Assets\BackgroundGirl.jpg;..\Assets\SimpleLauncher.png">
+      <Link>Assets\%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="SimpleLauncher\Config\Shortcuts.ini;SimpleLauncher\Config\settings.json">
+    <Content Include="Config\Shortcuts.ini;Config\settings.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="SimpleLauncher\Parent Apps\**\*">
+    <Content Include="Parent Apps\**\*">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
